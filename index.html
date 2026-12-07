@@ -321,6 +321,7 @@ function renderStatusBar(lastUpdated, latestRate) {
       const dot = document.createElement('span'); dot.className = 'dot';
       c.appendChild(dot); c.appendChild(document.createTextNode('проверка каждые 3 минуты')); return c; },
     () => mkChip('Telegram: редкий сид · ножи до 27 000 ₽, оружие до 20 000 ₽ · топ-5 или до +15% к минимуму'),
+    () => mkChip('Без потолка цены · Stiletto Doppler Phase 2 и Butterfly Freehand (кроме BS)'),
     () => mkChip('обновлено: ' + (lastUpdated ? fmtDate(lastUpdated) : '—')),
     () => mkChip('курс ЦБ: ' + (latestRate !== null ? fmtRate(latestRate) : '—')),
   ];

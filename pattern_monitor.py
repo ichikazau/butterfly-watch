@@ -8,6 +8,9 @@ import ijson
 
 LIS_SKINS_EXPORT = "https://lis-skins.com/market_export_json/api_csgo_full.json"
 EXPORT_TRANSFER_TIMEOUT = 100
+STILETTO_DOPPLER_PHASE_2 = "★ Stiletto Knife | Doppler Phase 2"
+BUTTERFLY_FREEHAND = "★ Butterfly Knife | Freehand"
+
 # Blue Gem picks combine collector guides with inspected playside coverage.
 # https://steamcommunity.com/sharedfiles/filedetails/?id=3090086681
 # https://skinrate.app/patterns/blue-gem
@@ -35,6 +38,19 @@ PATTERN_CATALOG = {
         f"★ {model} | Case Hardened": {seed: "Blue Gem" for seed in seeds}
         for model, seeds in CASE_HARDENED_KNIVES.items()
     },
+    STILETTO_DOPPLER_PHASE_2: {
+        seed: "Отслеживаемый паттерн" for seed in (
+            7, 39, 59, 72, 77, 106, 119, 153, 166, 190,
+            194, 209, 244, 259, 265, 279, 286, 290, 360, 369,
+            374, 383, 408, 409, 419, 423, 432, 443, 469, 502,
+            526, 574, 594, 595, 600, 638, 646, 650, 659, 720,
+            816, 839, 857, 859, 861, 893, 896, 913, 951, 954,
+            969, 983, 999,
+        )
+    },
+    BUTTERFLY_FREEHAND: dict.fromkeys(
+        (38, 41, 137, 143, 186, 347, 493, 523, 675, 818, 876), "Purple Blade"
+    ),
     # https://skin.gallery/skin/navaja-knife-fade
     "★ Navaja Knife | Fade": {763: "100% Fade", 575: "99.99% Fade"},
     # https://steamcommunity.com/sharedfiles/filedetails/?id=3137163506
@@ -87,6 +103,8 @@ def tracked_market_names():
             variants = (base, f"StatTrak™ {base}", f"Souvenir {base}")
         for variant in variants:
             for wear in WEAR_NAMES:
+                if base == BUTTERFLY_FREEHAND and wear == "Battle-Scarred":
+                    continue
                 names[f"{variant} ({wear})"] = seeds
     return names
 

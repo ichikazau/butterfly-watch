@@ -10,7 +10,13 @@ from datetime import datetime, timezone
 from decimal import Decimal
 from html import escape
 
-from pattern_monitor import PATTERN_CATALOG, fetch_export_listings, tracked_market_names
+from pattern_monitor import (
+    BUTTERFLY_FREEHAND,
+    PATTERN_CATALOG,
+    STILETTO_DOPPLER_PHASE_2,
+    fetch_export_listings,
+    tracked_market_names,
+)
 
 DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json")
 LIS_SKINS_FEED = "https://lis-skins.com/market_export_json/csgo.json"
@@ -257,14 +263,18 @@ def fetch_pattern_snapshot(previous, now):
 
 
 def eligible_pattern_offers(name, group, rub_per_dollar):
-    price_limit = PATTERN_MAX_KNIFE_PRICE_RUB if name.startswith("★ ") else PATTERN_MAX_GUN_PRICE_RUB
+    finish = name.rsplit(" (", 1)[0].replace("★ StatTrak™ ", "★ ", 1)
+    if finish in (STILETTO_DOPPLER_PHASE_2, BUTTERFLY_FREEHAND):
+        price_limit = None
+    else:
+        price_limit = PATTERN_MAX_KNIFE_PRICE_RUB if name.startswith("★ ") else PATTERN_MAX_GUN_PRICE_RUB
     floor = Decimal(str(group["floor_price"]))
     max_premium = floor * PATTERN_MAX_PREMIUM_RATE
     for lot in group["lots"]:
         price = Decimal(str(lot["price"]))
         price_rub = price * rub_per_dollar
         premium = price - floor
-        if price_rub <= price_limit and (
+        if (price_limit is None or price_rub <= price_limit) and (
             lot["rank"] <= PATTERN_TOP_COUNT or premium <= max_premium
         ):
             yield lot, price_rub, premium * rub_per_dollar, premium / floor

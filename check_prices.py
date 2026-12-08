@@ -6,7 +6,7 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from html import escape
 
@@ -320,6 +320,40 @@ def notify_pattern_matches(data, snapshot, usd_rate, market):
     data["notified_top_patterns"] = notified
 
 
+def price_alerts(data, by_name, now_dt):
+    histories = {item["name"]: item["history"] for item in data["items"].values()}
+    state = data.setdefault("price_alert_state", {})
+    alerts = []
+    for name in sorted(set(histories) | set(tracked_market_names())):
+        if name.removeprefix("StatTrak™ ").removeprefix("Souvenir ").startswith("AK-47 |"):
+            continue
+        entry = by_name.get(name, {})
+        price = entry.get("price")
+        if type(price) not in (int, float) or not math.isfinite(price) or price <= 0:
+            continue
+        history = histories.get(name)
+        if history:
+            previous = history[-1]["price"]
+            minimum = min(point["price"] for point in history)
+            since = history[0]["t"]
+        else:
+            baseline = state.get(name, {})
+            previous = baseline.get("previous", price)
+            minimum = baseline.get("minimum", price)
+            since = baseline.get("since", now_dt.isoformat())
+        reasons = []
+        if price < minimum and now_dt - datetime.fromisoformat(since.replace("Z", "+00:00")) >= timedelta(hours=24):
+            reasons.append(f"новый минимум (было ${minimum:.2f})")
+        if previous > 0 and Decimal(str(price)) <= Decimal(str(previous)) * Decimal("0.95"):
+            reasons.append(f"падение на {(1 - price / previous) * 100:.1f}% за проверку (было ${previous:.2f})")
+        if reasons:
+            url = escape(entry.get("url") or "")
+            alerts.append(f"<b>{escape(name)}</b> · ${price:.2f}\n{', '.join(reasons)}\n{url}".rstrip())
+        if name not in histories:
+            state[name] = {"previous": price, "minimum": min(minimum, price), "since": since}
+    return alerts
+
+
 def main():
     now_dt = datetime.now(timezone.utc)
     now = now_dt.isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -357,6 +391,7 @@ def main():
         rate_history.append({"t": now, "rate": usd_rate})
         trim(rate_history)
 
+    alerts = price_alerts(data, by_name, now_dt)
     for slug, match_name in ITEMS.items():
         entry = by_name.get(match_name)
         item_data = data["items"].setdefault(slug, {
@@ -398,6 +433,9 @@ def main():
             except Exception as e:
                 print(f"WARNING: csmarketcap check failed for {match_name}: {e}", file=sys.stderr)
             time.sleep(CSMARKETCAP_REQUEST_DELAY)
+
+    for start in range(0, len(alerts), 8):
+        send_telegram("📉 <b>Butterfly Watch: снижение цены</b>\n\n" + "\n\n".join(alerts[start:start + 8]))
 
     if pattern_snapshot is not None:
         data["pattern_snapshot"] = pattern_snapshot

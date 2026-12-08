@@ -255,13 +255,16 @@ async function loadAndRender() {
   const content = document.getElementById('content');
   let data;
   try {
-    const res = await fetch('data.json?_=' + Date.now());
+    const res = await fetch('data.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     data = await res.json();
   } catch (e) {
-    content.innerHTML = '<div class="error">Не удалось загрузить data.json: ' + e + '</div>';
+    if (!LAST_UPDATED) content.textContent = 'Не удалось загрузить цены. Повторим автоматически.';
+    console.warn('Не удалось обновить цены', e);
     return;
   }
 
+  if (!data.last_updated || (LAST_UPDATED && Date.parse(data.last_updated) <= Date.parse(LAST_UPDATED))) return;
   LAST_UPDATED = data.last_updated;
 
   const rateHistory = (data.usd_rub && data.usd_rub.history) || [];
@@ -785,7 +788,15 @@ const crosshairPlugin = {
   },
 };
 
-loadAndRender();
+async function refreshPrices() {
+  try {
+    if (!document.hidden || !LAST_UPDATED) await loadAndRender();
+  } finally {
+    setTimeout(refreshPrices, 3 * 60 * 1000);
+  }
+}
+
+refreshPrices();
 </script>
 </body>
 </html>

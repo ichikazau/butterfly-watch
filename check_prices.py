@@ -280,6 +280,15 @@ def eligible_pattern_offers(name, group, rub_per_dollar):
             yield lot, price_rub, premium * rub_per_dollar, premium / floor
 
 
+def market_name_without_edition(name):
+    return name.removeprefix("StatTrak™ ").removeprefix("Souvenir ")
+
+
+def alerts_muted(name):
+    base = market_name_without_edition(name)
+    return base.startswith(("AWP | PAW (", "Glock-18 | ", "MAC-10 | "))
+
+
 def notify_pattern_matches(data, snapshot, usd_rate, market):
     if type(usd_rate) not in (float, int) or not math.isfinite(usd_rate) or usd_rate <= 0:
         print("Skipping pattern alerts without a valid USD/RUB rate", file=sys.stderr)
@@ -289,6 +298,8 @@ def notify_pattern_matches(data, snapshot, usd_rate, market):
     previous = data.get("notified_top_patterns", {})
     notified = {}
     for name, group in snapshot["pattern_offers"].items():
+        if alerts_muted(name):
+            continue
         active_ids = {lot["id"] for lot in group["lots"]}
         delivered = active_ids.intersection(previous.get(name, ()))
         pending = []
@@ -325,7 +336,7 @@ def price_alerts(data, by_name, now_dt):
     state = data.setdefault("price_alert_state", {})
     alerts = []
     for name in sorted(set(histories) | set(tracked_market_names())):
-        if name.removeprefix("StatTrak™ ").removeprefix("Souvenir ").startswith("AK-47 |"):
+        if alerts_muted(name) or market_name_without_edition(name).startswith("AK-47 |"):
             continue
         entry = by_name.get(name, {})
         price = entry.get("price")

@@ -335,8 +335,13 @@ def price_alerts(data, by_name, now_dt):
     histories = {item["name"]: item["history"] for item in data["items"].values()}
     state = data.setdefault("price_alert_state", {})
     alerts = []
-    for name in sorted(set(histories) | set(tracked_market_names())):
+    pattern_names = tracked_market_names()
+    dual_alert_finishes = (STILETTO_DOPPLER_PHASE_2, BUTTERFLY_FREEHAND)
+    for name in sorted(set(histories) | set(pattern_names)):
         if alerts_muted(name) or market_name_without_edition(name).startswith("AK-47 |"):
+            continue
+        finish = name.rsplit(" (", 1)[0].replace("★ StatTrak™ ", "★ ", 1)
+        if name in pattern_names and finish not in dual_alert_finishes:
             continue
         entry = by_name.get(name, {})
         price = entry.get("price")

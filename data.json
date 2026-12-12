@@ -5,10 +5,6 @@
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-slaughter-minimal-wear/",
       "history": [
         {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 887.49
-        },
-        {
           "t": "2026-11-25T02:21:24Z",
           "price": 887.49
         },
@@ -32259,6 +32255,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 953.48
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 953.48
         }
       ],
       "csmarketcap": {
@@ -32266,17 +32266,13 @@
         "min_market": "aim-market",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-slaughter/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "slaughter-fn": {
       "name": "★ Butterfly Knife | Slaughter (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-slaughter-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1016.96
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1016.96
@@ -64528,6 +64524,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1121.68
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1121.68
         }
       ],
       "csmarketcap": {
@@ -64535,17 +64535,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-slaughter/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "autotronic-ft": {
       "name": "★ Butterfly Knife | Autotronic (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-autotronic-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 569.07
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 569.07
@@ -96797,6 +96793,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 599.27
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 599.27
         }
       ],
       "csmarketcap": {
@@ -96804,17 +96804,13 @@
         "min_market": "dmarket",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-autotronic/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "tiger-tooth-fn": {
       "name": "★ Butterfly Knife | Tiger Tooth (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-tiger-tooth-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 779.65
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 779.65
@@ -129066,6 +129062,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 822.9
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 822.9
         }
       ],
       "csmarketcap": {
@@ -129073,17 +129073,13 @@
         "min_market": "rapidskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-tiger-tooth/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "gamma-doppler-p4-mw": {
       "name": "★ Butterfly Knife | Gamma Doppler Phase 4 (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-gamma-doppler-phase-4-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1546.42
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1546.42
@@ -161335,24 +161331,24 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1481.83
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1481.83
         }
       ],
       "csmarketcap": {
         "min_price": 1482.48,
         "min_market": "buff163",
-        "lis_cheapest": false,
+        "lis_cheapest": true,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-gamma-doppler-phase-4/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "gamma-doppler-p4-fn": {
       "name": "★ Butterfly Knife | Gamma Doppler Phase 4 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-gamma-doppler-phase-4-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1263.2
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1263.2
@@ -193604,6 +193600,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1370.64
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1370.64
         }
       ],
       "csmarketcap": {
@@ -193611,17 +193611,13 @@
         "min_market": "youpin",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-gamma-doppler-phase-4/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "gamma-doppler-p3-fn": {
       "name": "★ Butterfly Knife | Gamma Doppler Phase 3 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-gamma-doppler-phase-3-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1263.03
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1263.03
@@ -225873,6 +225869,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1427.35
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1427.35
         }
       ],
       "csmarketcap": {
@@ -225880,17 +225880,13 @@
         "min_market": "youpin",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-gamma-doppler-phase-3/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "gamma-doppler-p1-fn": {
       "name": "★ Butterfly Knife | Gamma Doppler Phase 1 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-gamma-doppler-phase-1-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1301.79
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1301.79
@@ -258142,6 +258138,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1315.09
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1315.09
         }
       ],
       "csmarketcap": {
@@ -258149,17 +258149,13 @@
         "min_market": "youpin",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-gamma-doppler-phase-1/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "doppler-p3-fn": {
       "name": "★ Butterfly Knife | Doppler Phase 3 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-doppler-phase-3-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1680.76
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1680.76
@@ -290411,6 +290407,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1574.06
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1574.06
         }
       ],
       "csmarketcap": {
@@ -290418,17 +290418,13 @@
         "min_market": "skins-monkey",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-doppler-phase-3/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "fade-fn": {
       "name": "★ Butterfly Knife | Fade (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-fade-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1484.83
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1484.83
@@ -322680,6 +322676,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1688.59
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1688.59
         }
       ],
       "csmarketcap": {
@@ -322687,17 +322687,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-fade/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-doppler-phase-1-fn": {
       "name": "★ Karambit | Doppler Phase 1 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-doppler-phase-1-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 888.8
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 888.8
@@ -354949,24 +354945,24 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 952
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 952
         }
       ],
       "csmarketcap": {
         "min_price": 955.15,
         "min_market": "skinland",
-        "lis_cheapest": false,
+        "lis_cheapest": true,
         "url": "https://csmarketcap.com/ru/item/karambit-doppler-phase-1/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-doppler-phase-3-fn": {
       "name": "★ Karambit | Doppler Phase 3 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-doppler-phase-3-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 861.28
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 861.28
@@ -387218,6 +387214,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1019.4
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1019.4
         }
       ],
       "csmarketcap": {
@@ -387225,17 +387225,13 @@
         "min_market": "youpin",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-doppler-phase-3/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-doppler-phase-3-mw": {
       "name": "★ Karambit | Doppler Phase 3 (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-doppler-phase-3-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-23T09:18:22Z",
-          "price": 1229.91
-        },
         {
           "t": "2026-11-23T09:21:23Z",
           "price": 1229.91
@@ -419487,6 +419483,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1263.36
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1263.49
         }
       ],
       "csmarketcap": {
@@ -419494,17 +419494,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-doppler-phase-3/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-doppler-phase-4-fn": {
       "name": "★ Karambit | Doppler Phase 4 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-doppler-phase-4-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 968.17
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 968.17
@@ -451756,6 +451752,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1010.04
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1010.04
         }
       ],
       "csmarketcap": {
@@ -451763,17 +451763,13 @@
         "min_market": "youpin",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-doppler-phase-4/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-doppler-phase-4-mw": {
       "name": "★ Karambit | Doppler Phase 4 (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-doppler-phase-4-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1138.86
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1138.86
@@ -484025,6 +484021,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1077.58
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1077.58
         }
       ],
       "csmarketcap": {
@@ -484032,17 +484032,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-doppler-phase-4/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-marble-fade-fn": {
       "name": "★ Karambit | Marble Fade (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-marble-fade-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 731.56
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 731.56
@@ -516294,6 +516290,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 834.97
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 834.97
         }
       ],
       "csmarketcap": {
@@ -516301,17 +516301,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-marble-fade/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-marble-fade-mw": {
       "name": "★ Karambit | Marble Fade (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-marble-fade-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1097.92
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1097.92
@@ -548563,6 +548559,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 994.02
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 994.02
         }
       ],
       "csmarketcap": {
@@ -548570,17 +548570,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-marble-fade/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-slaughter-fn": {
       "name": "★ Karambit | Slaughter (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-slaughter-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 940.05
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 940.05
@@ -580832,6 +580828,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 871.72
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 871.72
         }
       ],
       "csmarketcap": {
@@ -580839,17 +580839,13 @@
         "min_market": "dmarket",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-slaughter/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-slaughter-ft": {
       "name": "★ Karambit | Slaughter (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-slaughter-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 717.27
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 717.27
@@ -613101,6 +613097,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 705.33
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 705.33
         }
       ],
       "csmarketcap": {
@@ -613108,17 +613108,13 @@
         "min_market": "dmarket",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-slaughter/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-slaughter-mw": {
       "name": "★ Karambit | Slaughter (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-slaughter-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 665.06
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 665.06
@@ -645370,6 +645366,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 782.32
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 782.32
         }
       ],
       "csmarketcap": {
@@ -645377,17 +645377,13 @@
         "min_market": "skins-monkey",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-slaughter/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-tiger-tooth-fn": {
       "name": "★ Karambit | Tiger Tooth (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-tiger-tooth-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 612.8
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 612.8
@@ -677639,6 +677635,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 709.55
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 709.55
         }
       ],
       "csmarketcap": {
@@ -677646,17 +677646,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-tiger-tooth/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-tiger-tooth-mw": {
       "name": "★ Karambit | Tiger Tooth (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-tiger-tooth-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 814.67
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 814.67
@@ -709908,6 +709904,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 827.58
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 827.58
         }
       ],
       "csmarketcap": {
@@ -709915,17 +709915,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-tiger-tooth/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "butterfly-knife-freehand-fn": {
       "name": "★ Butterfly Knife | Freehand (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-freehand-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 507.67
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 507.67
@@ -742177,6 +742173,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 545.53
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 545.53
         }
       ],
       "csmarketcap": {
@@ -742184,17 +742184,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-freehand/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "butterfly-knife-freehand-ft": {
       "name": "★ Butterfly Knife | Freehand (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-freehand-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 411.46
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 410.83
@@ -774446,6 +774442,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 465.44
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 465.44
         }
       ],
       "csmarketcap": {
@@ -774453,17 +774453,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-freehand/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "butterfly-knife-freehand-mw": {
       "name": "★ Butterfly Knife | Freehand (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-freehand-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 445.53
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 445.53
@@ -806715,6 +806711,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 496.47
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 496.47
         }
       ],
       "csmarketcap": {
@@ -806722,17 +806722,13 @@
         "min_market": "aim-market",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-freehand/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-aquamarine-revenge-fn": {
       "name": "AK-47 | Aquamarine Revenge (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-aquamarine-revenge-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 128.63
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 128.63
@@ -838984,6 +838980,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 142.66
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 142.66
         }
       ],
       "csmarketcap": {
@@ -838991,17 +838991,13 @@
         "min_market": "skinport",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-aquamarine-revenge/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-aquamarine-revenge-mw": {
       "name": "AK-47 | Aquamarine Revenge (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-aquamarine-revenge-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 45.69
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 45.69
@@ -871253,6 +871249,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 48.4
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 48.4
         }
       ],
       "csmarketcap": {
@@ -871260,17 +871260,13 @@
         "min_market": "tradeit",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-aquamarine-revenge/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-b-the-monster-fn": {
       "name": "AK-47 | B the Monster (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-b-the-monster-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 238.27
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 238.27
@@ -903522,6 +903518,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 301.29
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 301.29
         }
       ],
       "csmarketcap": {
@@ -903529,17 +903529,13 @@
         "min_market": "mannco",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-b-the-monster/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-b-the-monster-ft": {
       "name": "AK-47 | B the Monster (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/ak-47-b-the-monster-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 52.46
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 52.46
@@ -935791,6 +935787,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 60.27
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 60.27
         }
       ],
       "csmarketcap": {
@@ -935798,17 +935798,13 @@
         "min_market": "aim-market",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-b-the-monster/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-b-the-monster-mw": {
       "name": "AK-47 | B the Monster (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-b-the-monster-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 95.12
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 95.12
@@ -968060,6 +968056,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 111.46
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 111.46
         }
       ],
       "csmarketcap": {
@@ -968067,17 +968067,13 @@
         "min_market": "rapidskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-b-the-monster/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-bloodsport-fn": {
       "name": "AK-47 | Bloodsport (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-bloodsport-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 110.56
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 110.56
@@ -1000329,6 +1000325,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 128.84
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 128.84
         }
       ],
       "csmarketcap": {
@@ -1000336,17 +1000336,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-bloodsport/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-bloodsport-ft": {
       "name": "AK-47 | Bloodsport (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/ak-47-bloodsport-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 81.84
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 81.84
@@ -1032598,6 +1032594,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 89.95
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 92.02
         }
       ],
       "csmarketcap": {
@@ -1032605,17 +1032605,13 @@
         "min_market": "aim-market",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-bloodsport/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-bloodsport-mw": {
       "name": "AK-47 | Bloodsport (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-bloodsport-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 89.63
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 89.63
@@ -1064867,6 +1064863,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 102.96
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 103.19
         }
       ],
       "csmarketcap": {
@@ -1064874,17 +1064874,13 @@
         "min_market": "aim-market",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-bloodsport/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-inheritance-fn": {
       "name": "AK-47 | Inheritance (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-inheritance-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 70.01
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 70.01
@@ -1097136,6 +1097132,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 78.01
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 78.01
         }
       ],
       "csmarketcap": {
@@ -1097143,17 +1097143,13 @@
         "min_market": "tradeit",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-inheritance/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-inheritance-mw": {
       "name": "AK-47 | Inheritance (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-inheritance-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 39.63
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 39.63
@@ -1129405,6 +1129401,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 45.34
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 45.34
         }
       ],
       "csmarketcap": {
@@ -1129412,17 +1129412,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-inheritance/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-neon-rider-fn": {
       "name": "AK-47 | Neon Rider (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-neon-rider-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 143.16
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 143.16
@@ -1161674,6 +1161670,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 149.43
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 149.6
         }
       ],
       "csmarketcap": {
@@ -1161681,17 +1161681,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-neon-rider/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-neon-rider-ft": {
       "name": "AK-47 | Neon Rider (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/ak-47-neon-rider-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 37.1
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 37.1
@@ -1193943,6 +1193939,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 36.61
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 36.47
         }
       ],
       "csmarketcap": {
@@ -1193950,17 +1193950,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-neon-rider/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-neon-rider-mw": {
       "name": "AK-47 | Neon Rider (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-neon-rider-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 53.19
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 53.19
@@ -1226212,6 +1226208,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 54.08
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 54.08
         }
       ],
       "csmarketcap": {
@@ -1226219,17 +1226219,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-neon-rider/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-point-disarray-fn": {
       "name": "AK-47 | Point Disarray (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-point-disarray-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 42.05
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 42.05
@@ -1258481,6 +1258477,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 45.42
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 45.42
         }
       ],
       "csmarketcap": {
@@ -1258488,17 +1258488,13 @@
         "min_market": "ntskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-point-disarray/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-the-empress-fn": {
       "name": "AK-47 | The Empress (Factory New)",
       "url": "https://lis-skins.com/market/csgo/ak-47-the-empress-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 168.67
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 168.67
@@ -1290750,6 +1290746,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 187.39
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 187.39
         }
       ],
       "csmarketcap": {
@@ -1290757,17 +1290757,13 @@
         "min_market": "dmarket",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-the-empress/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-the-empress-ft": {
       "name": "AK-47 | The Empress (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/ak-47-the-empress-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 72.18
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 72.18
@@ -1323019,6 +1323015,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 78.5
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 78.5
         }
       ],
       "csmarketcap": {
@@ -1323026,17 +1323026,13 @@
         "min_market": "aim-market",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-the-empress/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-the-empress-mw": {
       "name": "AK-47 | The Empress (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-the-empress-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 77.16
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 77.16
@@ -1355288,6 +1355284,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 87.5
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 87.5
         }
       ],
       "csmarketcap": {
@@ -1355295,17 +1355295,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-the-empress/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-vulcan-ft": {
       "name": "AK-47 | Vulcan (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/ak-47-vulcan-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 130.03
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 130.03
@@ -1387557,6 +1387553,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 141.98
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 141.98
         }
       ],
       "csmarketcap": {
@@ -1387564,17 +1387564,13 @@
         "min_market": "uuskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-vulcan/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "ak-47-vulcan-mw": {
       "name": "AK-47 | Vulcan (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/ak-47-vulcan-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 236.89
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 236.89
@@ -1419826,6 +1419822,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 261.57
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 261.57
         }
       ],
       "csmarketcap": {
@@ -1419833,17 +1419833,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/ak-47-vulcan/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "slaughter-ft": {
       "name": "★ Butterfly Knife | Slaughter (Field-Tested)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-slaughter-field-tested/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 981.64
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 981.64
@@ -1452095,6 +1452091,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 905.32
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 905.32
         }
       ],
       "csmarketcap": {
@@ -1452102,17 +1452102,13 @@
         "min_market": "rapidskins",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-slaughter/field-tested",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "gamma-doppler-p2-mw": {
       "name": "★ Butterfly Knife | Gamma Doppler Phase 2 (Minimal Wear)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-gamma-doppler-phase-2-minimal-wear/",
       "history": [
-        {
-          "t": "2026-11-23T23:12:23Z",
-          "price": 1803.88
-        },
         {
           "t": "2026-11-23T23:15:30Z",
           "price": 1803.88
@@ -1484364,24 +1484360,24 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1625.4
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1625.4
         }
       ],
       "csmarketcap": {
         "min_price": 1578.78,
         "min_market": "skinland",
-        "lis_cheapest": true,
+        "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-gamma-doppler-phase-2/minimal-wear",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "gamma-doppler-p2-fn": {
       "name": "★ Butterfly Knife | Gamma Doppler Phase 2 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-gamma-doppler-phase-2-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1463.64
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1463.64
@@ -1516633,6 +1516629,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1648.22
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1648.22
         }
       ],
       "csmarketcap": {
@@ -1516640,17 +1516640,13 @@
         "min_market": "buff163",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-gamma-doppler-phase-2/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "butterfly-doppler-p1-fn": {
       "name": "★ Butterfly Knife | Doppler Phase 1 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-doppler-phase-1-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1829.85
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1829.85
@@ -1548902,6 +1548898,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1790.45
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1790.45
         }
       ],
       "csmarketcap": {
@@ -1548909,17 +1548909,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-doppler-phase-1/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "butterfly-doppler-p2-fn": {
       "name": "★ Butterfly Knife | Doppler Phase 2 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-doppler-phase-2-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 3019.89
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 3019.89
@@ -1581171,24 +1581167,24 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 3360.55
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 3360.55
         }
       ],
       "csmarketcap": {
         "min_price": 3146.08,
         "min_market": "skinland",
-        "lis_cheapest": true,
+        "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-doppler-phase-2/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "butterfly-doppler-p4-fn": {
       "name": "★ Butterfly Knife | Doppler Phase 4 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-butterfly-knife-doppler-phase-4-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 2323.36
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 2323.36
@@ -1613440,6 +1613436,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 2313.07
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 2313.07
         }
       ],
       "csmarketcap": {
@@ -1613447,17 +1613447,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/butterfly-knife-doppler-phase-4/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-doppler-p2-fn": {
       "name": "★ Karambit | Doppler Phase 2 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-doppler-phase-2-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1261.09
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1261.09
@@ -1645709,6 +1645705,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1442.86
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1442.86
         }
       ],
       "csmarketcap": {
@@ -1645716,17 +1645716,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-doppler-phase-2/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-gamma-doppler-p1-fn": {
       "name": "★ Karambit | Gamma Doppler Phase 1 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-gamma-doppler-phase-1-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1394.39
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1394.39
@@ -1677978,6 +1677974,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1510.52
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1510.52
         }
       ],
       "csmarketcap": {
@@ -1677985,17 +1677985,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-gamma-doppler-phase-1/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-gamma-doppler-p2-fn": {
       "name": "★ Karambit | Gamma Doppler Phase 2 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-gamma-doppler-phase-2-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1621.51
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1621.51
@@ -1710247,6 +1710243,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1766.43
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1766.43
         }
       ],
       "csmarketcap": {
@@ -1710254,17 +1710254,13 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-gamma-doppler-phase-2/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-gamma-doppler-p3-fn": {
       "name": "★ Karambit | Gamma Doppler Phase 3 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-gamma-doppler-phase-3-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1166.36
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1166.36
@@ -1742516,6 +1742512,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1312.23
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1312.23
         }
       ],
       "csmarketcap": {
@@ -1742523,17 +1742523,13 @@
         "min_market": "youpin",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-gamma-doppler-phase-3/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "karambit-gamma-doppler-p4-fn": {
       "name": "★ Karambit | Gamma Doppler Phase 4 (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-karambit-gamma-doppler-phase-4-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 1206.9
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 1206.9
@@ -1774785,24 +1774781,24 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 1240.75
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 1240.75
         }
       ],
       "csmarketcap": {
         "min_price": 1221.42,
         "min_market": "skinland",
-        "lis_cheapest": true,
+        "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/karambit-gamma-doppler-phase-4/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     },
     "talon-knife-fade-fn": {
       "name": "★ Talon Knife | Fade (Factory New)",
       "url": "https://lis-skins.com/market/csgo/%E2%98%85-talon-knife-fade-factory-new/",
       "history": [
-        {
-          "t": "2026-11-25T02:18:31Z",
-          "price": 600.33
-        },
         {
           "t": "2026-11-25T02:21:24Z",
           "price": 600.33
@@ -1807054,6 +1807050,10 @@
         {
           "t": "2026-12-12T01:12:22Z",
           "price": 625.24
+        },
+        {
+          "t": "2026-12-12T01:15:20Z",
+          "price": 625.24
         }
       ],
       "csmarketcap": {
@@ -1807061,16 +1807061,12 @@
         "min_market": "csfloat",
         "lis_cheapest": false,
         "url": "https://csmarketcap.com/ru/item/talon-knife-fade/factory-new",
-        "checked_at": "2026-12-12T01:00:25Z"
+        "checked_at": "2026-12-12T01:15:20Z"
       }
     }
   },
   "usd_rub": {
     "history": [
-      {
-        "t": "2026-11-24T21:54:24Z",
-        "rate": 82.1664
-      },
       {
         "t": "2026-11-24T21:57:24Z",
         "rate": 82.1664
@@ -1839322,13 +1839318,17 @@
       {
         "t": "2026-12-12T01:12:22Z",
         "rate": 82.7937
+      },
+      {
+        "t": "2026-12-12T01:15:20Z",
+        "rate": 82.7937
       }
     ]
   },
-  "last_updated": "2026-12-12T01:12:22Z",
+  "last_updated": "2026-12-12T01:15:20Z",
   "pattern_snapshot": {
-    "etag": "W/\"4ac38574cb380e5a4e92c94fff10e8fc-43\"",
-    "checked_at": "2026-12-12T01:12:22Z",
+    "etag": "W/\"a6146b72ace402ce26c4f7230bb29f47-43\"",
+    "checked_at": "2026-12-12T01:15:20Z",
     "catalog": {
       "★ Bayonet | Case Hardened": {
         "555": "Blue Gem",
@@ -1839605,14 +1839605,14 @@
         ]
       },
       "★ Survival Knife | Case Hardened (Minimal Wear)": {
-        "floor_price": 82.41,
+        "floor_price": 84.65,
         "lots": [
           {
             "id": 498752609,
             "price": 2668.52,
             "item_paint_seed": 634,
             "item_float": 0.135744094848633,
-            "rank": 108,
+            "rank": 107,
             "label": "Blue Gem"
           }
         ]
@@ -1839667,7 +1839667,7 @@
             "price": 482.28,
             "item_paint_seed": 523,
             "item_float": 0.17745554447174,
-            "rank": 42,
+            "rank": 47,
             "label": "Purple Blade"
           }
         ]
@@ -1839719,7 +1839719,7 @@
             "price": 302.54,
             "item_paint_seed": 670,
             "item_float": 0.14602482318878,
-            "rank": 136,
+            "rank": 137,
             "label": "Blue Gem"
           }
         ]
@@ -1839732,7 +1839732,7 @@
             "price": 231.17,
             "item_paint_seed": 670,
             "item_float": 0.36988586187363,
-            "rank": 259,
+            "rank": 260,
             "label": "Blue Gem"
           },
           {
@@ -1839740,7 +1839740,7 @@
             "price": 232.72,
             "item_paint_seed": 670,
             "item_float": 0.29102498292923,
-            "rank": 261,
+            "rank": 262,
             "label": "Blue Gem"
           },
           {
@@ -1839748,7 +1839748,7 @@
             "price": 240.48,
             "item_paint_seed": 670,
             "item_float": 0.21231150627136,
-            "rank": 262,
+            "rank": 263,
             "label": "Blue Gem"
           },
           {
@@ -1839756,7 +1839756,7 @@
             "price": 240.48,
             "item_paint_seed": 670,
             "item_float": 0.31679302453995,
-            "rank": 263,
+            "rank": 264,
             "label": "Blue Gem"
           }
         ]
@@ -1839837,7 +1839837,7 @@
             "price": 20.97,
             "item_paint_seed": 148,
             "item_float": 0.40315532684326,
-            "rank": 191,
+            "rank": 189,
             "label": "Blue Gem"
           }
         ]
@@ -1839863,7 +1839863,7 @@
             "price": 232.72,
             "item_paint_seed": 12,
             "item_float": 0.060280974954367,
-            "rank": 1946,
+            "rank": 1947,
             "label": "Golden Mountain"
           },
           {
@@ -1839871,7 +1839871,7 @@
             "price": 238.62,
             "item_paint_seed": 379,
             "item_float": 0.068944208323956,
-            "rank": 1947,
+            "rank": 1948,
             "label": "Golden Mountain"
           },
           {
@@ -1839879,7 +1839879,7 @@
             "price": 279.1,
             "item_paint_seed": 12,
             "item_float": 0.032686520367861,
-            "rank": 1958,
+            "rank": 1959,
             "label": "Golden Mountain"
           },
           {
@@ -1839887,7 +1839887,7 @@
             "price": 295.41,
             "item_paint_seed": 12,
             "item_float": 0.060261376202106,
-            "rank": 1967,
+            "rank": 1968,
             "label": "Golden Mountain"
           },
           {
@@ -1839895,7 +1839895,7 @@
             "price": 344.74,
             "item_paint_seed": 379,
             "item_float": 0.041826192289591,
-            "rank": 1972,
+            "rank": 1973,
             "label": "Golden Mountain"
           },
           {
@@ -1839903,7 +1839903,7 @@
             "price": 363.92,
             "item_paint_seed": 12,
             "item_float": 0.058098439127207,
-            "rank": 1973,
+            "rank": 1974,
             "label": "Golden Mountain"
           }
         ]
@@ -1839916,7 +1839916,7 @@
             "price": 44.07,
             "item_paint_seed": 379,
             "item_float": 0.12322663515806,
-            "rank": 2698,
+            "rank": 2700,
             "label": "Golden Mountain"
           },
           {
@@ -1839924,7 +1839924,7 @@
             "price": 65.01,
             "item_paint_seed": 12,
             "item_float": 0.12482189387083,
-            "rank": 3040,
+            "rank": 3042,
             "label": "Golden Mountain"
           },
           {
@@ -1839932,7 +1839932,7 @@
             "price": 66.55,
             "item_paint_seed": 12,
             "item_float": 0.10207041352987,
-            "rank": 3043,
+            "rank": 3045,
             "label": "Golden Mountain"
           },
           {
@@ -1839940,7 +1839940,7 @@
             "price": 69.73,
             "item_paint_seed": 12,
             "item_float": 0.097568988800049,
-            "rank": 3050,
+            "rank": 3052,
             "label": "Golden Mountain"
           },
           {
@@ -1839948,7 +1839948,7 @@
             "price": 71.21,
             "item_paint_seed": 12,
             "item_float": 0.1138361915946,
-            "rank": 3053,
+            "rank": 3055,
             "label": "Golden Mountain"
           },
           {
@@ -1839956,7 +1839956,7 @@
             "price": 72.76,
             "item_paint_seed": 12,
             "item_float": 0.080908171832561,
-            "rank": 3054,
+            "rank": 3056,
             "label": "Golden Mountain"
           },
           {
@@ -1839964,7 +1839964,7 @@
             "price": 77.27,
             "item_paint_seed": 12,
             "item_float": 0.11554913967848,
-            "rank": 3057,
+            "rank": 3059,
             "label": "Golden Mountain"
           },
           {
@@ -1839972,7 +1839972,7 @@
             "price": 80.67,
             "item_paint_seed": 12,
             "item_float": 0.13605995476246,
-            "rank": 3064,
+            "rank": 3066,
             "label": "Golden Mountain"
           },
           {
@@ -1839980,7 +1839980,7 @@
             "price": 103.32,
             "item_paint_seed": 12,
             "item_float": 0.093492545187473,
-            "rank": 3371,
+            "rank": 3373,
             "label": "Golden Mountain"
           },
           {
@@ -1839988,7 +1839988,7 @@
             "price": 123.97,
             "item_paint_seed": 379,
             "item_float": 0.12724195420742,
-            "rank": 3377,
+            "rank": 3379,
             "label": "Golden Mountain"
           },
           {
@@ -1839996,7 +1839996,7 @@
             "price": 137.77,
             "item_paint_seed": 12,
             "item_float": 0.091585598886013,
-            "rank": 3384,
+            "rank": 3386,
             "label": "Golden Mountain"
           },
           {
@@ -1840004,7 +1840004,7 @@
             "price": 139.63,
             "item_paint_seed": 379,
             "item_float": 0.093430183827877,
-            "rank": 3388,
+            "rank": 3390,
             "label": "Golden Mountain"
           },
           {
@@ -1840012,7 +1840012,7 @@
             "price": 153.6,
             "item_paint_seed": 379,
             "item_float": 0.078992515802383,
-            "rank": 3389,
+            "rank": 3391,
             "label": "Golden Mountain"
           },
           {
@@ -1840020,7 +1840020,7 @@
             "price": 154.83,
             "item_paint_seed": 12,
             "item_float": 0.075743325054646,
-            "rank": 3390,
+            "rank": 3392,
             "label": "Golden Mountain"
           }
         ]
@@ -1840033,7 +1840033,7 @@
             "price": 10.35,
             "item_paint_seed": 379,
             "item_float": 0.27518784999847,
-            "rank": 4454,
+            "rank": 4455,
             "label": "Golden Mountain"
           },
           {
@@ -1840041,7 +1840041,7 @@
             "price": 10.35,
             "item_paint_seed": 379,
             "item_float": 0.2733202278614,
-            "rank": 4455,
+            "rank": 4456,
             "label": "Golden Mountain"
           },
           {
@@ -1840049,7 +1840049,7 @@
             "price": 10.55,
             "item_paint_seed": 12,
             "item_float": 0.29071658849716,
-            "rank": 4458,
+            "rank": 4459,
             "label": "Golden Mountain"
           },
           {
@@ -1840057,7 +1840057,7 @@
             "price": 10.71,
             "item_paint_seed": 12,
             "item_float": 0.28829273581505,
-            "rank": 4464,
+            "rank": 4465,
             "label": "Golden Mountain"
           },
           {
@@ -1840065,7 +1840065,7 @@
             "price": 10.71,
             "item_paint_seed": 12,
             "item_float": 0.28798764944077,
-            "rank": 4465,
+            "rank": 4466,
             "label": "Golden Mountain"
           },
           {
@@ -1840073,7 +1840073,7 @@
             "price": 13.79,
             "item_paint_seed": 12,
             "item_float": 0.30064299702644,
-            "rank": 4568,
+            "rank": 4569,
             "label": "Golden Mountain"
           },
           {
@@ -1840081,7 +1840081,7 @@
             "price": 15.36,
             "item_paint_seed": 12,
             "item_float": 0.26122677326202,
-            "rank": 4653,
+            "rank": 4654,
             "label": "Golden Mountain"
           },
           {
@@ -1840089,7 +1840089,7 @@
             "price": 15.36,
             "item_paint_seed": 12,
             "item_float": 0.31331017613411,
-            "rank": 4654,
+            "rank": 4655,
             "label": "Golden Mountain"
           },
           {
@@ -1840097,7 +1840097,7 @@
             "price": 15.51,
             "item_paint_seed": 12,
             "item_float": 0.31386718153954,
-            "rank": 4657,
+            "rank": 4658,
             "label": "Golden Mountain"
           },
           {
@@ -1840105,7 +1840105,7 @@
             "price": 16.9,
             "item_paint_seed": 12,
             "item_float": 0.29980710148811,
-            "rank": 4683,
+            "rank": 4684,
             "label": "Golden Mountain"
           },
           {
@@ -1840113,7 +1840113,7 @@
             "price": 17.3,
             "item_paint_seed": 379,
             "item_float": 0.2588914334774,
-            "rank": 4686,
+            "rank": 4687,
             "label": "Golden Mountain"
           },
           {
@@ -1840121,7 +1840121,7 @@
             "price": 20.02,
             "item_paint_seed": 12,
             "item_float": 0.24927018582821,
-            "rank": 4719,
+            "rank": 4720,
             "label": "Golden Mountain"
           },
           {
@@ -1840129,7 +1840129,7 @@
             "price": 20.02,
             "item_paint_seed": 12,
             "item_float": 0.24819493293762,
-            "rank": 4720,
+            "rank": 4721,
             "label": "Golden Mountain"
           },
           {
@@ -1840137,7 +1840137,7 @@
             "price": 21.45,
             "item_paint_seed": 12,
             "item_float": 0.19928124547005,
-            "rank": 4725,
+            "rank": 4726,
             "label": "Golden Mountain"
           },
           {
@@ -1840145,7 +1840145,7 @@
             "price": 21.45,
             "item_paint_seed": 12,
             "item_float": 0.21446017920971,
-            "rank": 4726,
+            "rank": 4727,
             "label": "Golden Mountain"
           },
           {
@@ -1840153,7 +1840153,7 @@
             "price": 21.45,
             "item_paint_seed": 12,
             "item_float": 0.206965893507,
-            "rank": 4727,
+            "rank": 4728,
             "label": "Golden Mountain"
           },
           {
@@ -1840161,7 +1840161,7 @@
             "price": 21.45,
             "item_paint_seed": 12,
             "item_float": 0.26478204131126,
-            "rank": 4728,
+            "rank": 4729,
             "label": "Golden Mountain"
           },
           {
@@ -1840169,7 +1840169,7 @@
             "price": 23.12,
             "item_paint_seed": 12,
             "item_float": 0.21613317728043,
-            "rank": 4730,
+            "rank": 4731,
             "label": "Golden Mountain"
           },
           {
@@ -1840177,7 +1840177,7 @@
             "price": 23.12,
             "item_paint_seed": 12,
             "item_float": 0.20578509569168,
-            "rank": 4731,
+            "rank": 4732,
             "label": "Golden Mountain"
           },
           {
@@ -1840185,7 +1840185,7 @@
             "price": 26.58,
             "item_paint_seed": 379,
             "item_float": 0.19723989069462,
-            "rank": 4746,
+            "rank": 4747,
             "label": "Golden Mountain"
           },
           {
@@ -1840193,7 +1840193,7 @@
             "price": 26.58,
             "item_paint_seed": 379,
             "item_float": 0.17649702727795,
-            "rank": 4747,
+            "rank": 4748,
             "label": "Golden Mountain"
           },
           {
@@ -1840201,7 +1840201,7 @@
             "price": 26.87,
             "item_paint_seed": 379,
             "item_float": 0.22407233715057,
-            "rank": 4748,
+            "rank": 4749,
             "label": "Golden Mountain"
           },
           {
@@ -1840209,7 +1840209,7 @@
             "price": 27.15,
             "item_paint_seed": 12,
             "item_float": 0.30462682247162,
-            "rank": 4749,
+            "rank": 4750,
             "label": "Golden Mountain"
           },
           {
@@ -1840217,7 +1840217,7 @@
             "price": 29.16,
             "item_paint_seed": 12,
             "item_float": 0.31394425034523,
-            "rank": 4753,
+            "rank": 4754,
             "label": "Golden Mountain"
           },
           {
@@ -1840225,7 +1840225,7 @@
             "price": 35.95,
             "item_paint_seed": 12,
             "item_float": 0.16054894030094,
-            "rank": 4768,
+            "rank": 4769,
             "label": "Golden Mountain"
           },
           {
@@ -1840233,7 +1840233,7 @@
             "price": 35.95,
             "item_paint_seed": 12,
             "item_float": 0.16164875030518,
-            "rank": 4769,
+            "rank": 4770,
             "label": "Golden Mountain"
           },
           {
@@ -1840241,7 +1840241,7 @@
             "price": 35.95,
             "item_paint_seed": 12,
             "item_float": 0.16753301024437,
-            "rank": 4770,
+            "rank": 4771,
             "label": "Golden Mountain"
           },
           {
@@ -1840249,7 +1840249,7 @@
             "price": 36.92,
             "item_paint_seed": 379,
             "item_float": 0.29491010308266,
-            "rank": 4773,
+            "rank": 4774,
             "label": "Golden Mountain"
           },
           {
@@ -1840257,7 +1840257,7 @@
             "price": 38.78,
             "item_paint_seed": 12,
             "item_float": 0.29356980323792,
-            "rank": 4775,
+            "rank": 4776,
             "label": "Golden Mountain"
           },
           {
@@ -1840265,7 +1840265,7 @@
             "price": 43.44,
             "item_paint_seed": 379,
             "item_float": 0.15663778781891,
-            "rank": 4777,
+            "rank": 4778,
             "label": "Golden Mountain"
           },
           {
@@ -1840273,7 +1840273,7 @@
             "price": 44.69,
             "item_paint_seed": 379,
             "item_float": 0.28895139694214,
-            "rank": 4781,
+            "rank": 4782,
             "label": "Golden Mountain"
           },
           {
@@ -1840281,7 +1840281,7 @@
             "price": 46.54,
             "item_paint_seed": 379,
             "item_float": 0.18136608600616,
-            "rank": 4782,
+            "rank": 4783,
             "label": "Golden Mountain"
           },
           {
@@ -1840289,7 +1840289,7 @@
             "price": 52.44,
             "item_paint_seed": 379,
             "item_float": 0.2937975525856,
-            "rank": 5725,
+            "rank": 5726,
             "label": "Golden Mountain"
           }
         ]
@@ -1840315,7 +1840315,7 @@
             "price": 6.98,
             "item_paint_seed": 379,
             "item_float": 0.49061411619186,
-            "rank": 713,
+            "rank": 711,
             "label": "Golden Mountain"
           }
         ]
@@ -1840349,20 +1840349,20 @@
             "price": 682.65,
             "item_paint_seed": 948,
             "item_float": 0.066934794187546,
-            "rank": 128,
+            "rank": 129,
             "label": "Pink Gem"
           }
         ]
       },
       "AK-47 | Aphrodite (Minimal Wear)": {
-        "floor_price": 24,
+        "floor_price": 23.99,
         "lots": [
           {
             "id": 675776602,
             "price": 135.74,
             "item_paint_seed": 948,
             "item_float": 0.13762536644936,
-            "rank": 695,
+            "rank": 696,
             "label": "Pink Gem"
           },
           {
@@ -1840370,7 +1840370,7 @@
             "price": 277.4,
             "item_paint_seed": 948,
             "item_float": 0.11805415153503,
-            "rank": 730,
+            "rank": 731,
             "label": "Pink Gem"
           },
           {
@@ -1840378,7 +1840378,7 @@
             "price": 341.33,
             "item_paint_seed": 904,
             "item_float": 0.14738349616528,
-            "rank": 738,
+            "rank": 739,
             "label": "Pink Gem"
           }
         ]
@@ -1840391,7 +1840391,7 @@
             "price": 292.92,
             "item_paint_seed": 904,
             "item_float": 0.24382182955742,
-            "rank": 1356,
+            "rank": 1352,
             "label": "Pink Gem"
           }
         ]
@@ -1840404,7 +1840404,7 @@
             "price": 20.55,
             "item_paint_seed": 904,
             "item_float": 0.70690715312958,
-            "rank": 1639,
+            "rank": 1630,
             "label": "Pink Gem"
           }
         ]
@@ -1840417,7 +1840417,7 @@
             "price": 15.52,
             "item_paint_seed": 490,
             "item_float": 0.066878005862236,
-            "rank": 2362,
+            "rank": 2332,
             "label": "Blue Gem"
           },
           {
@@ -1840425,7 +1840425,7 @@
             "price": 16.33,
             "item_paint_seed": 490,
             "item_float": 0.058145392686129,
-            "rank": 2365,
+            "rank": 2335,
             "label": "Blue Gem"
           },
           {
@@ -1840433,7 +1840433,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.055353738367558,
-            "rank": 2366,
+            "rank": 2336,
             "label": "Blue Gem"
           },
           {
@@ -1840441,7 +1840441,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.059425570070744,
-            "rank": 2367,
+            "rank": 2337,
             "label": "Blue Gem"
           },
           {
@@ -1840449,7 +1840449,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.055333126336336,
-            "rank": 2368,
+            "rank": 2338,
             "label": "Blue Gem"
           },
           {
@@ -1840457,7 +1840457,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.056395187973976,
-            "rank": 2369,
+            "rank": 2339,
             "label": "Blue Gem"
           },
           {
@@ -1840465,7 +1840465,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.054904986172915,
-            "rank": 2370,
+            "rank": 2340,
             "label": "Blue Gem"
           },
           {
@@ -1840473,7 +1840473,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.057966761291027,
-            "rank": 2371,
+            "rank": 2341,
             "label": "Blue Gem"
           },
           {
@@ -1840481,7 +1840481,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.060911189764738,
-            "rank": 2372,
+            "rank": 2342,
             "label": "Blue Gem"
           },
           {
@@ -1840489,7 +1840489,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.057005327194929,
-            "rank": 2373,
+            "rank": 2343,
             "label": "Blue Gem"
           },
           {
@@ -1840497,7 +1840497,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.054544620215893,
-            "rank": 2374,
+            "rank": 2344,
             "label": "Blue Gem"
           },
           {
@@ -1840505,7 +1840505,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.056246817111969,
-            "rank": 2375,
+            "rank": 2345,
             "label": "Blue Gem"
           },
           {
@@ -1840513,7 +1840513,7 @@
             "price": 16.52,
             "item_paint_seed": 490,
             "item_float": 0.060173340141773,
-            "rank": 2376,
+            "rank": 2346,
             "label": "Blue Gem"
           },
           {
@@ -1840521,7 +1840521,7 @@
             "price": 30.5,
             "item_paint_seed": 490,
             "item_float": 0.047030225396156,
-            "rank": 2408,
+            "rank": 2378,
             "label": "Blue Gem"
           },
           {
@@ -1840529,7 +1840529,7 @@
             "price": 32.69,
             "item_paint_seed": 490,
             "item_float": 0.039043940603733,
-            "rank": 2412,
+            "rank": 2382,
             "label": "Blue Gem"
           }
         ]
@@ -1840542,7 +1840542,7 @@
             "price": 11.49,
             "item_paint_seed": 674,
             "item_float": 0.14493542909622,
-            "rank": 610,
+            "rank": 612,
             "label": "Blue Gem"
           },
           {
@@ -1840550,7 +1840550,7 @@
             "price": 11.49,
             "item_paint_seed": 674,
             "item_float": 0.14830014109612,
-            "rank": 611,
+            "rank": 613,
             "label": "Blue Gem"
           },
           {
@@ -1840558,7 +1840558,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.12653571367264,
-            "rank": 614,
+            "rank": 616,
             "label": "Blue Gem"
           },
           {
@@ -1840566,7 +1840566,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.1418197453022,
-            "rank": 615,
+            "rank": 617,
             "label": "Blue Gem"
           },
           {
@@ -1840574,7 +1840574,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.12856693565845,
-            "rank": 616,
+            "rank": 618,
             "label": "Blue Gem"
           },
           {
@@ -1840582,7 +1840582,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.13705810904503,
-            "rank": 617,
+            "rank": 619,
             "label": "Blue Gem"
           },
           {
@@ -1840590,7 +1840590,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.13265609741211,
-            "rank": 618,
+            "rank": 620,
             "label": "Blue Gem"
           },
           {
@@ -1840598,7 +1840598,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.12982600927353,
-            "rank": 619,
+            "rank": 621,
             "label": "Blue Gem"
           },
           {
@@ -1840606,7 +1840606,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.12756302952766,
-            "rank": 620,
+            "rank": 622,
             "label": "Blue Gem"
           },
           {
@@ -1840614,7 +1840614,7 @@
             "price": 11.96,
             "item_paint_seed": 674,
             "item_float": 0.14454171061516,
-            "rank": 621,
+            "rank": 623,
             "label": "Blue Gem"
           },
           {
@@ -1840622,7 +1840622,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.07642600685358,
-            "rank": 622,
+            "rank": 624,
             "label": "Blue Gem"
           },
           {
@@ -1840630,7 +1840630,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.082998730242252,
-            "rank": 623,
+            "rank": 625,
             "label": "Blue Gem"
           },
           {
@@ -1840638,7 +1840638,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.11806981265545,
-            "rank": 624,
+            "rank": 626,
             "label": "Blue Gem"
           },
           {
@@ -1840646,7 +1840646,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.083106622099876,
-            "rank": 625,
+            "rank": 627,
             "label": "Blue Gem"
           },
           {
@@ -1840654,7 +1840654,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.11356507241726,
-            "rank": 626,
+            "rank": 628,
             "label": "Blue Gem"
           },
           {
@@ -1840662,7 +1840662,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.094933152198792,
-            "rank": 627,
+            "rank": 629,
             "label": "Blue Gem"
           },
           {
@@ -1840670,7 +1840670,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.096451215445995,
-            "rank": 628,
+            "rank": 630,
             "label": "Blue Gem"
           },
           {
@@ -1840678,7 +1840678,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.097163200378418,
-            "rank": 629,
+            "rank": 631,
             "label": "Blue Gem"
           },
           {
@@ -1840686,7 +1840686,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.094714649021626,
-            "rank": 630,
+            "rank": 632,
             "label": "Blue Gem"
           },
           {
@@ -1840694,7 +1840694,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.09512697160244,
-            "rank": 631,
+            "rank": 633,
             "label": "Blue Gem"
           },
           {
@@ -1840702,7 +1840702,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.11071620136499,
-            "rank": 632,
+            "rank": 634,
             "label": "Blue Gem"
           },
           {
@@ -1840710,7 +1840710,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.092858336865902,
-            "rank": 633,
+            "rank": 635,
             "label": "Blue Gem"
           },
           {
@@ -1840718,7 +1840718,7 @@
             "price": 12.12,
             "item_paint_seed": 674,
             "item_float": 0.090016238391399,
-            "rank": 634,
+            "rank": 636,
             "label": "Blue Gem"
           }
         ]
@@ -1840731,7 +1840731,7 @@
             "price": 40.38,
             "item_paint_seed": 384,
             "item_float": 0.073158085346222,
-            "rank": 313,
+            "rank": 311,
             "label": "Full Black"
           }
         ]
@@ -1840763,7 +1840763,7 @@
         ]
       },
       "Glock-18 | Trace Lock (Field-Tested)": {
-        "floor_price": 0.71,
+        "floor_price": 0.67,
         "lots": [
           {
             "id": 645352420,
@@ -1840783,7 +1840783,7 @@
             "price": 0.62,
             "item_paint_seed": 679,
             "item_float": 0.58206009864807,
-            "rank": 245,
+            "rank": 244,
             "label": "White Gem"
           }
         ]
